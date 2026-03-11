@@ -35,4 +35,26 @@ Main responsibilities:
 * calculateTotal()
 * Getter methods (e.g. getItem(), getQuantity())
 
+  # How I approached the problem.
+  First, I identified the inputs required for the program, which are the item number, quantity, and price per item. I used JOptionPane dialogs to collect this information from the user.
+
+Next, I created an Order class to store the order details and perform calculations such as subtotal, VAT, and total price.
+
+The main class then creates an object of the Order class and calls its methods to calculate the required values. Finally, the program formats and displays the receipt using a message dialog box.
+
+This approach separates the user interface from the calculation logic, making the program easier to understand and maintain.
+
+# OPP Concepts 
+A class is a blueprint used to create objects. In this project, the Order class defines the structure for an order. An object is an instance of a class.
+
+8 Encapsulation
+
+Encapsulation is used by keeping the variables in the Order class private and accessing them through methods. This protects the data and ensures calculations are handled correctly.
+
+* Constants
+
+Constants are used for fixed values in the program. For example, the VAT rate (15%) can be stored as a constant so that it does not change during execution.
+
+  
+
   

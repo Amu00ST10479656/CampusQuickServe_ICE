@@ -55,6 +55,10 @@ Encapsulation is used by keeping the variables in the Order class private and ac
 
 Constants are used for fixed values in the program. For example, the VAT rate (15%) can be stored as a constant so that it does not change during execution.
 
+# Screenshot
+<img width="1919" height="979" alt="Screenshot 2026-03-10 040112" src="https://github.com/user-attachments/assets/881399de-d079-48c5-acab-4151e0c484a0" />
+
+
   
 
   
